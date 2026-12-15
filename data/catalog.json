@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": "v1",
-  "updatedAt": "2026-11-26T11:43:47.476Z",
+  "updatedAt": "2026-12-15T11:45:45.603Z",
   "items": [
     {
       "name": "ARCEUS X v5 & NEO",
@@ -80,9 +80,9 @@
       "platform": "Android",
       "pcCategory": "",
       "status": "online",
-      "version": "10.108",
-      "compatibilityVersion": "2.747.1486",
-      "updatedAt": "2026-11-17T01:11:00.000Z",
+      "version": "10.62",
+      "compatibilityVersion": "2.750.2046",
+      "updatedAt": "2026-12-15T12:35:00.000Z",
       "websiteUrl": "https://deltaexploits.gg/",
       "communityUrl": "https://discord.gg/deltax",
       "icon": "<:delta:1552534266347397180>",
@@ -96,7 +96,7 @@
       "unc": "99",
       "id": "entry-android-delta",
       "createdAt": "2026-11-01T14:20:44.080Z",
-      "modifiedAt": "2026-11-22T11:58:56.311Z",
+      "modifiedAt": "2026-12-15T11:45:44.156Z",
       "idicon": ""
     },
     {
