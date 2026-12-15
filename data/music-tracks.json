@@ -53,19 +53,6 @@
       "updatedAt": "2026-11-12T04:53:04.983Z"
     },
     {
-      "id": "track-6d8c2102db6db5",
-      "title": "Cô Gái Vàng",
-      "artist": "HUYR X TÙNG VIU",
-      "genre": "Dance / EDM",
-      "url": "./music/005-co-gai-vang-huyr-x-tung-viu.mp3",
-      "sourceType": "audio",
-      "pinned": false,
-      "addedAt": "2026-11-06T14:53:11.939Z",
-      "sourceUrl": "https://www.youtube.com/watch?v=SFvVDYvoSVE&list=RDARwpZBKGkcU&index=23",
-      "artworkUrl": "./uploads/co-gai-vang-huyr-x-tung-viu-artwork.jpg",
-      "updatedAt": "2026-11-12T04:54:02.407Z"
-    },
-    {
       "id": "track-5984f9fb278cfd",
       "title": "Counting Stars",
       "artist": "OneRepublic",
@@ -77,6 +64,19 @@
       "sourceUrl": "https://www.youtube.com/watch?v=mgT0N3tMP74",
       "artworkUrl": "./uploads/counting-stars-onerepublic-artwork.jpg",
       "updatedAt": "2026-11-12T04:54:37.865Z"
+    },
+    {
+      "id": "track-6d8c2102db6db5",
+      "title": "Cô Gái Vàng",
+      "artist": "HUYR X TÙNG VIU",
+      "genre": "Dance / EDM",
+      "url": "./music/005-co-gai-vang-huyr-x-tung-viu.mp3",
+      "sourceType": "audio",
+      "pinned": false,
+      "addedAt": "2026-11-06T14:53:11.939Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=SFvVDYvoSVE&list=RDARwpZBKGkcU&index=23",
+      "artworkUrl": "./uploads/co-gai-vang-huyr-x-tung-viu-artwork.jpg",
+      "updatedAt": "2026-11-12T04:54:02.407Z"
     },
     {
       "id": "track-8a02d242719860",
