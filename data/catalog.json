@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": "v1",
-  "updatedAt": "2026-12-16T14:34:20.886Z",
+  "updatedAt": "2026-12-16T14:36:02.230Z",
   "items": [
     {
       "name": "ARCEUS X v5 & NEO",
@@ -367,14 +367,14 @@
       "name": "SirHurt",
       "platform": "PC",
       "pcCategory": "paid",
-      "status": "maintenance",
+      "status": "online",
       "version": "5.480",
-      "compatibilityVersion": "4ea8e85481e34f46",
-      "updatedAt": "2026-11-10T17:06:00.000Z",
+      "compatibilityVersion": "dd5930ab197f4590",
+      "updatedAt": "2026-12-16T00:01:00.000Z",
       "websiteUrl": "https://sirhurt.net/",
       "communityUrl": "https://discord.gg/sirhurt",
       "icon": "<:sirhurt:1566471311352664064>",
-      "summary": "```ansi\n\u001b[1;36m               ✧ UPDATE\n[^] Updated to V5.480 for version-4ea8e85481e34f46 and currently is working.\u001b[0m\n```",
+      "summary": "```ansi\n\u001b[1;36m               ✧ UPDATE\n[^] Updated to V5.485 for version-dd5930ab197f4590 and currently is working\u001b[0m\n```",
       "sourceUrl": "https://whatexpsare.online/",
       "thumbImageUrl": "./uploads/executor-0d93a5f2f4f42eb0.png",
       "websiteMainImageUrl": "",
@@ -384,7 +384,7 @@
       "unc": "99",
       "id": "entry-pc-sirhurt",
       "createdAt": "2026-11-01T12:52:59.679Z",
-      "modifiedAt": "2026-11-22T10:52:47.899Z",
+      "modifiedAt": "2026-12-16T14:35:19.520Z",
       "idicon": ""
     },
     {
@@ -510,9 +510,9 @@
   ],
   "stats": {
     "total": 21,
-    "online": 10,
+    "online": 11,
     "offline": 1,
-    "maintenance": 10,
+    "maintenance": 9,
     "unknown": 0,
     "platforms": {
       "PC": 16,
