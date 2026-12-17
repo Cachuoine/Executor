@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": "v1",
-  "updatedAt": "2026-12-17T14:11:54.967Z",
+  "updatedAt": "2026-12-17T14:13:39.379Z",
   "items": [
     {
       "name": "ARCEUS X v5 & NEO",
@@ -415,14 +415,14 @@
       "name": "VOLCANO",
       "platform": "PC",
       "pcCategory": "free",
-      "status": "maintenance",
-      "version": "3.2.10.5",
-      "compatibilityVersion": "4ea8e85481e34f46",
-      "updatedAt": "2026-11-11T02:20:00.000Z",
+      "status": "online",
+      "version": "3.2.14",
+      "compatibilityVersion": "dd5930ab197f4590",
+      "updatedAt": "2026-12-17T04:31:00.000Z",
       "websiteUrl": "https://volcano.wtf/",
       "communityUrl": "https://volcano.wtf/discord.html",
       "icon": "<:volcano:1566466305391857720>",
-      "summary": "```ansi\n\u001b[1;36m               ✧ UPDATE\n[^] Updated for version-4ea8e85481e34f46\u001b[0m\n```",
+      "summary": "```ansi\n\u001b[1;36m               ✧ UPDATE\n[^] Updated for version-dd5930ab197f4590\u001b[0m\n```",
       "sourceUrl": "https://whatexpsare.online/",
       "thumbImageUrl": "./uploads/executor-87c3c02783dae560.png",
       "websiteMainImageUrl": "",
@@ -432,7 +432,7 @@
       "unc": "99",
       "id": "entry-pc-volcano",
       "createdAt": "2026-11-01T13:20:00.604Z",
-      "modifiedAt": "2026-11-22T10:52:47.899Z",
+      "modifiedAt": "2026-12-17T14:13:37.406Z",
       "idicon": ""
     },
     {
@@ -510,9 +510,9 @@
   ],
   "stats": {
     "total": 21,
-    "online": 14,
+    "online": 15,
     "offline": 1,
-    "maintenance": 6,
+    "maintenance": 5,
     "unknown": 0,
     "platforms": {
       "PC": 16,
