@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": "v1",
-  "updatedAt": "2026-12-17T14:16:59.295Z",
+  "updatedAt": "2026-12-18T04:22:22.943Z",
   "items": [
     {
       "name": "ARCEUS X v5 & NEO",
@@ -367,14 +367,14 @@
       "name": "SirHurt",
       "platform": "PC",
       "pcCategory": "paid",
-      "status": "maintenance",
-      "version": "5.480",
-      "compatibilityVersion": "dd5930ab197f4590",
-      "updatedAt": "2026-12-16T00:01:00.000Z",
+      "status": "online",
+      "version": "5.486",
+      "compatibilityVersion": "43c2aca1168645f1",
+      "updatedAt": "2026-12-17T23:51:00.000Z",
       "websiteUrl": "https://sirhurt.net/",
       "communityUrl": "https://discord.gg/sirhurt",
       "icon": "<:sirhurt:1566471311352664064>",
-      "summary": "```ansi\n\u001b[1;36m               ✧ UPDATE\n[^] Updated to V5.485 for version-dd5930ab197f4590 and currently is working\u001b[0m\n```",
+      "summary": "```ansi\n\u001b[1;36m               ✧ UPDATE\n[^] Updated to V5.485 for version-43c2aca1168645f1 and currently is working\u001b[0m\n```",
       "sourceUrl": "https://whatexpsare.online/",
       "thumbImageUrl": "./uploads/executor-0d93a5f2f4f42eb0.png",
       "websiteMainImageUrl": "",
@@ -384,8 +384,8 @@
       "unc": "99",
       "id": "entry-pc-sirhurt",
       "createdAt": "2026-11-01T12:52:59.679Z",
-      "modifiedAt": "2026-12-18T04:18:18.412Z",
-      "idicon": ""
+      "modifiedAt": "2026-12-18T04:22:20.752Z",
+      "idicon": "<:sirhurt:1566471311352664064>"
     },
     {
       "name": "VELOCITY",
@@ -510,9 +510,9 @@
   ],
   "stats": {
     "total": 21,
-    "online": 3,
+    "online": 4,
     "offline": 1,
-    "maintenance": 17,
+    "maintenance": 16,
     "unknown": 0,
     "platforms": {
       "PC": 16,
