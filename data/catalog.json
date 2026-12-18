@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": "v1",
-  "updatedAt": "2026-12-18T04:24:48.150Z",
+  "updatedAt": "2026-12-18T04:26:50.376Z",
   "items": [
     {
       "name": "ARCEUS X v5 & NEO",
@@ -439,14 +439,14 @@
       "name": "VOLT",
       "platform": "PC",
       "pcCategory": "paid",
-      "status": "maintenance",
-      "version": "1.4.0.0",
-      "compatibilityVersion": "dd5930ab197f4590",
-      "updatedAt": "2026-12-16T13:45:00.000Z",
+      "status": "online",
+      "version": "1.4.1.1",
+      "compatibilityVersion": "43c2aca1168645f1",
+      "updatedAt": "2026-12-18T04:23:00.000Z",
       "websiteUrl": "https://voltbz.net/",
       "communityUrl": "https://discord.com/invite/voltbz",
       "icon": "<:volt:1551962506984038502>",
-      "summary": "```ansi\n\u001b[1;36m               ✧ UPDATE\n[^] As we celebrate our first anniversary, we'd like to thank everyone for their continued support. Happy holidays!\n[^] Read the full release notes here: https://volt.rs/docs/releases/1.4\n\n\u001b[1;34m                ✚ ADD\n[+] This update introduces a redesigned UI, Decompiler v2, CLI & SDK, MCP, Headless Mode, OBS Streamproof, Volt-Signature, and more.\u001b[0m\n```",
+      "summary": "```ansi\n\u001b[1;36m               ✧ UPDATE\n[^] Updated for version-43c2aca1168645f1\n[^] UI 2.0.26:\n  ├─ Fixed \"Link with instance\" feature\n  ├─ Fixed execution support for plaintext files\n  ├─ Fixed indentation controls in the status bar\n  ├─ Fixed Markdown preview page and other visual fixes\n  └─ Added language selection in the status bar which affects your selected tab\n\n\u001b[1;32m                ✓ FIX\n[!] Fixed Drawing transparency bug\u001b[0m\n```",
       "sourceUrl": "https://whatexpsare.online/",
       "thumbImageUrl": "./uploads/executor-e6157f764c81ac5e.png",
       "websiteMainImageUrl": "",
@@ -456,8 +456,8 @@
       "unc": "99",
       "id": "entry-pc-volt",
       "createdAt": "2026-11-01T08:10:17.898Z",
-      "modifiedAt": "2026-12-18T04:18:18.412Z",
-      "idicon": ""
+      "modifiedAt": "2026-12-18T04:26:47.540Z",
+      "idicon": "<:volt:1551962506984038502>"
     },
     {
       "name": "VORTEX",
@@ -510,9 +510,9 @@
   ],
   "stats": {
     "total": 21,
-    "online": 5,
+    "online": 6,
     "offline": 1,
-    "maintenance": 15,
+    "maintenance": 14,
     "unknown": 0,
     "platforms": {
       "PC": 16,
